@@ -6,8 +6,8 @@
 
 A single-core and 4-core **TinyRV2 RISC-V** processor system designed and verified in Verilog RTL and PyMTL (2-person team). The system integrates custom pipelined processor cores, private instruction caches, a shared 4-bank data cache, and six ring networks, and was evaluated on five cross-compiled multi-threaded C benchmarks.
 
-- **Project Page:** [davidlin39.github.io/#/project/riscv-multicore](https://davidlin39.github.io/#/project/riscv-multicore)
-- **Report:** [Multicore RISC-V Report (PDF)](https://davidlin39.github.io/reports/multicore-riscv-report.pdf)
+- **[Project Page](https://davidlin39.github.io/#/project/riscv-multicore)**
+- **[Report](https://davidlin39.github.io/reports/multicore-riscv-report.pdf)**
 
 ## Architecture
 
